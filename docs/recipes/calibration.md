@@ -32,9 +32,13 @@ an automatic process, but it's not too fiddly.
 for each patch by combining the camera's filter response in that band
 by the reflectance spectrum of the patch. It then uses this this information,
 along with the measured reflectances (from the image) to
-generate gradient and intercept for the conversion to $R^\star$.
-* The **(a-c)/b** *expr* node subtracts the intercept and divides by
-the gradient to give the calibrated image. **It is important that the image
+generate gradients and intercepts for the conversion to $R^\star$. This
+is stored as a single calibration object, but the gradients $m$ and intercept
+$c$ are available as separate outputs if required. They are each a vector
+of values, one for each band.
+* The **calibration** node subtracts the intercept stored in the calibration
+object from the image, and divides by
+the gradient, to give the calibrated image. **It is important that the image
 input (a) should have no regions of interest, so don't take it from the *pct*
 node!**
 

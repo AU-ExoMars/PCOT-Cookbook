@@ -26,4 +26,6 @@ at the same position in both images, and feeding both images into the node.
 
 ![!Spectrum node](screenshots/specspec.png)
 
-
+There is a button to let you view the data as a table, and you can
+save the table as CSV. The table's format can also be changed; this is
+a global setting that will apply to all *spectrum* nodes.

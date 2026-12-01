@@ -24,6 +24,7 @@ nav:
         - recipes/calibration.md
         - recipes/calibration-saturated.md
         - recipes/assignfilters.md
+        - recipes/saving-calib.md
 
 markdown_extensions:
     - attr_list
